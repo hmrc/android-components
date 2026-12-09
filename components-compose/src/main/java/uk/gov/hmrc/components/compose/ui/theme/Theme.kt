@@ -137,7 +137,7 @@ private val DarkColorPalette = HmrcColors(
     hmrcPrimaryButtonTextColor = HmrcWhite,
     hmrcSecondaryButtonColor = HmrcTransparent,
     hmrcSecondaryButtonTextColor = HmrcPrimaryTeal,
-    hmrcSecondaryButtonRippleBackground = HmrcBlack,
+    hmrcSecondaryButtonRippleBackground = HmrcLavender,
     hmrcPrimaryButtonDisabledColor = HmrcGrey4,
     hmrcPrimaryButtonDisabledTextColor = HmrcGrey2,
 

@@ -15,6 +15,7 @@
     <public name="hmrc_grey_3" type="color" />
     <public name="hmrc_pink" type="color" />
     <public name="hmrc_yellow" type="color" />
+    <public name="hmrc_lavender" type="color" />
     <public name="hmrc_page_background" type="color" />
     <public name="hmrc_divider" type="color" />
     <public name="hmrc_dark_text" type="color" />

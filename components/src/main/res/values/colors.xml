@@ -27,6 +27,7 @@
     <color name="hmrc_grey_4">#FF6F777B</color>
     <color name="hmrc_pink">#FFCA2B75</color>
     <color name="hmrc_yellow">#FFFFBF47</color>
+    <color name="hmrc_lavender">#FF7A75A5</color>
     <color name="hmrc_page_background">@color/hmrc_grey_3</color>
     <color name="hmrc_divider">@color/hmrc_grey_2</color>
     <color name="hmrc_inset_bar">@color/hmrc_grey_2</color>
