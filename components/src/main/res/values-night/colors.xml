@@ -72,6 +72,8 @@
 
     <!--    NavBar-->
     <color name="hmrc_nav_bar_background">@color/hmrc_dark_navy_3</color>
+    <color name="bottom_nav_selected">@color/hmrc_primary_teal</color>
+    <color name="bottom_nav_unselected">@color/hmrc_white_new</color>
 
     <!--    confirmation-->
     <color name="hmrc_confirmation_background">@color/hmrc_primary_green</color>
