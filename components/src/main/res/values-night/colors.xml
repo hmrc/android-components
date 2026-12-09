@@ -24,6 +24,7 @@
     <color name="hmrc_grey_4">#FF6F777B</color>
     <color name="hmrc_yellow">#FFFEFF4F</color>
     <color name="hmrc_pink">#FFBB94FF</color>
+    <color name="hmrc_lavender">#FF7A75A5</color>
 
 <!--    old dark mode colors to be removed once all work is completed-->
     <color name="hmrc_white">#FF0B0C0C</color>
@@ -64,13 +65,15 @@
     <color name="hmrc_primary_button_text_color">@color/hmrc_white_new</color>
     <color name="hmrc_secondary_button_color">@color/hmrc_transparent</color>
     <color name="hmrc_secondary_button_text_color">@color/hmrc_primary_teal</color>
-    <color name="hmrc_secondary_button_ripple_background">@color/hmrc_black_new</color>
+    <color name="hmrc_secondary_button_ripple_background">@color/hmrc_lavender</color>
     <color name="hmrc_primary_button_disabled_color">@color/hmrc_grey_4</color>
     <color name="hmrc_primary_button_disabled_text_color">@color/hmrc_grey_2</color>
     <color name="hmrc_pin_pressed_color">@color/hmrc_white_new</color>
 
     <!--    NavBar-->
     <color name="hmrc_nav_bar_background">@color/hmrc_dark_navy_3</color>
+    <color name="bottom_nav_selected">@color/hmrc_primary_teal</color>
+    <color name="bottom_nav_unselected">@color/hmrc_white_new</color>
 
     <!--    confirmation-->
     <color name="hmrc_confirmation_background">@color/hmrc_primary_green</color>
