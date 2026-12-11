@@ -60,6 +60,9 @@
     <public name="hmrc_tab_bar_selected_text" type="color" />
     <public name="hmrc_tab_bar_unselected_text" type="color" />
     <public name="hmrc_tab_bar_border_selected" type="color" />
+    <public name="bottom_nav_selected" type="color" />
+    <public name="bottom_nav_unselected" type="color" />
+
 
 
 
