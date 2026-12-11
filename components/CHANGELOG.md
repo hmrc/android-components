@@ -16,6 +16,12 @@ Allowed headings:
 
 ## [Unreleased]
 
+## [4.12.2] - 2026-12-11Z
+
+### Changed
+
+* Dark Mode Bug Fixes HMA-12922 , pin screen dark mode pressed color
+
 ## [4.12.1] - 2026-12-09Z
 
 ### Changed
