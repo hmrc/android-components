@@ -92,7 +92,7 @@ private val LightColorPalette = HmrcColors(
     // Tab Bar
     tabBarBackground = HmrcWhite,
     tabBarSelectedText = HmrcBlue,
-    tabBarUnselectedText = HmrcGrey1,
+    tabBarUnselectedText = HmrcBlue,
     tabBarBorderSelected = HmrcBlue,
 
     // Donuts
