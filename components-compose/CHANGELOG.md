@@ -15,6 +15,12 @@ Allowed headings:
 -->
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-24Z
+
+### Changed
+
+* Dark Mode Bug Fixes HMA-13013, HMA-13020
+
 ## [0.2.1] - 2026-12-09Z
 
 ### Changed
